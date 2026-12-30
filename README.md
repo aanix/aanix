@@ -1,6 +1,6 @@
 # Hi, I'm Anchal Adiwal
 
-### Full Stack Developer | AI & Automation
+### Full Stack & AI Developer
 
 Building scalable web applications and exploring AI-powered automation.
 
